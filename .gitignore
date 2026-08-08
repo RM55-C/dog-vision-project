@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+train/
+test/
+*.zip
+
+# Model files
+*.h5
+
+# Logs
+logs/
